@@ -1,0 +1,129 @@
+.container {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.section-title::before {
+  content: '';
+  display: block;
+  width: 4px;
+  height: 22px;
+  background-color: #1a1a1a;
+  border-radius: 2px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  padding: 18px 24px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row-label {
+  width: 110px;
+  flex-shrink: 0;
+  font-size: 14px;
+  color: #666666;
+  font-weight: 500;
+}
+
+.row-value {
+  flex: 1;
+  font-size: 14px;
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+/* 日付行 */
+.date-value {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.date-part {
+  font-size: 14px;
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+/* 時間入力 */
+.time-range {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.time-input {
+  width: 80px;
+  height: 36px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 14px;
+  color: #1a1a1a;
+  font-weight: 500;
+  background: #ffffff;
+}
+
+.tilde {
+  font-size: 16px;
+  color: #999999;
+  line-height: 1;
+}
+
+/* 備考テキストエリア */
+.note-textarea {
+  width: 220px;
+  height: 64px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #1a1a1a;
+  font-family: inherit;
+  transition: border-color 0.15s;
+}
+
+
+/* フッター */
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.btn-modify {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  letter-spacing: 0.05em;
+}

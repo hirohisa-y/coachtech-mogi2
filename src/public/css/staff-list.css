@@ -1,0 +1,97 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+/* ページタイトル */
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 28px;
+  letter-spacing: 0.02em;
+  margin-top: 90px;
+}
+
+.page-title::before {
+  content: '';
+  display: block;
+  width: 5px;
+  height: 28px;
+  background-color: #222;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+/* テーブルラッパー */
+.table-wrapper {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  margin-top: 70px;
+}
+
+/* テーブル */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead tr {
+  background-color: #fff;
+}
+
+thead th {
+  padding: 16px 24px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #888;
+  text-align: center;
+  border-bottom: 1px solid #e8e8ed;
+  letter-spacing: 0.03em;
+}
+
+tbody tr {
+  border-bottom: 1px solid #f0f0f5;
+  transition: background-color 0.15s ease;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody td {
+  padding: 16px 24px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+}
+
+td.name {
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+td.email {
+  color: #555;
+  font-family: "SF Mono", "Courier New", monospace;
+  font-size: 13px;
+}
+
+/* 詳細ボタン */
+.btn-detail {
+  display: inline-block;
+  padding: 4px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: opacity 0.15s ease;
+}
